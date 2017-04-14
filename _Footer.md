@@ -1,2 +1,6 @@
-NAME_TEAM: \n DPN-S
+NAME_TEAM: DPN-S
 Email:- podect.999@gmail.com
+INSTA:
+albret_edition
+tele:
+EPPEA
